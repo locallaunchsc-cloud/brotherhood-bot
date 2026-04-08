@@ -1,0 +1,4 @@
+.env
+brotherhood.db
+__pycache__/
+*.pyc
